@@ -1,0 +1,3 @@
+/Users/beneslami/codes/dsent/CMakeFiles/dsent.dir
+/Users/beneslami/codes/dsent/CMakeFiles/edit_cache.dir
+/Users/beneslami/codes/dsent/CMakeFiles/rebuild_cache.dir
